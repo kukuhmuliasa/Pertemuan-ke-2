@@ -11,7 +11,7 @@ if(!isset($_POST['username']) || !isset($_POST['password'])) {
 $username = $_POST['username'] ?? '';
 $password = $_POST['password'] ?? '';
 
-echo "Selamat Datang : " . htmlspecialchars($username, ENT_QUOTES, 'UTF-8') . "<br>";
+echo "Welcome : " . htmlspecialchars($username, ENT_QUOTES, 'UTF-8') . "<br>";
 
 if ($username == $username_valid && $password == $password_valid) {
 
